@@ -4,9 +4,50 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PORTFOLIO</title>
-    <script src="/js/script.js"></script>
+    <link rel="stylesheet" href="/css/style.css">
 </head>
-<body>
-    
+<body class="light">
+    <button id="theme-toggle" aria-label="Toggle theme">Toggle Theme</button>
+    <div class="container">
+        <header>
+            <h1>Hi, I'm LoKi</h1>
+            <p>Welcome to my portfolio</p>
+            <nav aria-label="Main navigation">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <main>
+            <section id="about">
+                <h2>About Me</h2>
+                <p>I'm learning web development and enjoy creating simple, useful websites.</p>
+            </section>
+
+            <section id="projects">
+                <h2 id="my-projects">My Projects </h2>
+                <article>
+                    <h3>Personal Portfolio</h3>
+                    <p>A small website introducing me and showcasing my work.</p>
+                </article>
+                <article>
+                    <h3>Coming Soon</h3>
+                    <p>I'm working on more projects. Check back soon!</p>
+                </article>
+            </section>
+
+            <section id="contact">
+                <h2>Get in Touch</h2>
+                <p><a href="mailto:hello@example.com">Send me an email</a></p>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 LoKi. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="/js/script.js"></script>
 </body>
 </html>
