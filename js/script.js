@@ -35,6 +35,10 @@ const projects = [
 const projectsCont = document.querySelector('#projects');
 
 const ChargerProjets = (projects) => {
+
+    const my_projects = document.querySelector('#my-projects');
+    my_projects.textContent = `My Projects (${projects.length})`;
+
     for(const projet of projects){
         const article = document.createElement("article");
         const title = document.createElement("h3");
@@ -55,3 +59,19 @@ const ChargerProjets = (projects) => {
 }
 
 ChargerProjets(projects);
+
+const quotesCont = document.querySelector('#quotes');
+
+const ChargerQuotes = async () => {
+    const resp = await fetch("https://randomapi.dev/api/quotes");
+    const results = await resp.json();
+
+    for(const quote of results.data) {
+        const quoteP = document.createElement('p');
+        quoteP.textContent = quote.text;
+
+        quotesCont.appendChild(quoteP);
+    }
+}
+
+ChargerQuotes();
